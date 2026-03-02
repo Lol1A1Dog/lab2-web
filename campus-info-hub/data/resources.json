@@ -1,0 +1,30 @@
+[
+    {
+        "name": "Biblioteca Centrala",
+        "type": "studiu",
+        "location": "Cladirea A, Etajul 1",
+        "program": "L-V: 08:00-20:00",
+        "tags": ["carti", "liniste", "calculatoare"]
+    },
+    {
+        "name": "Cantina Studenteasca",
+        "type": "alimentatie",
+        "location": "Cladirea B, Parter",
+        "program": "L-V: 11:00-19:00",
+        "tags": ["mancare calda", "socializare", "cafea"]
+    },
+    {
+        "name": "Sala de Lectura 24/7",
+        "type": "studiu",
+        "location": "Camin 3, Parter",
+        "program": "Non-stop",
+        "tags": ["studiu intens", "noapte", "wi-fi"]
+    },
+    {
+        "name": "Teren de Sport",
+        "type": "recreere",
+        "location": "In spatele caminelor",
+        "program": "L-D: 08:00-22:00",
+        "tags": ["sport", "fotbal", "aer liber"]
+    }
+]
